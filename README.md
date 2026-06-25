@@ -33,10 +33,10 @@ skincare-dev/
 
 ## Trigger examples
 
-- "我想开发一个新的保湿精华" → formula development
-- "帮我做库存核对" → inventory cross-reference
-- "给我新建一个配方文档" → HTML formula document
-- "把项目文件重新编号" → file organization
+- "I want develop a serum" → formula development
+- "I want check inventory" → inventory cross-reference
+- "Give me a formula document" → HTML formula document
+- "organization those files" → file organization
 
 ## Output language
 
