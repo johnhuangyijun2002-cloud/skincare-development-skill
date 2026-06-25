@@ -2,7 +2,7 @@
 
 ## Lab Inventory
 
-**Google Sheets ID:** `1p32vGV9KCJ11fWjNhjvtHfGlgnzQ60RsIFmwZeRU97U`
+**Google Sheets ID:** `YOUR_INVENTORY_SHEET_ID`
 
 Access via Google Sheets MCP. If unavailable, ask user to paste the relevant content.
 
