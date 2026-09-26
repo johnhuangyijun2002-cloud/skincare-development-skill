@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>蓝甘菊水感果冻面膜 — 打样方案 v1</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#F8FBF9;color:#1C1C1C;padding:2rem;max-width:1200px;margin:0 auto}
+h1{font-size:22px;font-weight:500;color:#1B4332;margin-bottom:4px}
+.subtitle{font-size:13px;color:#6B7280;margin-bottom:2rem}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1rem}
+.panel{background:#fff;border:0.5px solid #E5E7EB;border-radius:12px;overflow:hidden;margin-bottom:1rem}
+.panel-head{padding:12px 16px;border-bottom:0.5px solid #E5E7EB}
+.badge{display:inline-block;font-size:11px;font-weight:500;padding:2px 8px;border-radius:6px;margin-bottom:6px}
+.badge-ref{background:#E1F5EE;color:#0F6E56}
+.badge-new{background:#EEEDFE;color:#3C3489}
+.badge-gel{background:#E6F1FB;color:#185FA5}
+.badge-v1{background:#E6F1FB;color:#185FA5}
+.badge-removed{background:#FCEBEB;color:#A32D2D}
+.panel-head h3{font-size:15px;font-weight:500;color:#1C1C1C}
+.panel-head p{font-size:12px;color:#6B7280;margin-top:2px}
+.section-label{font-size:11px;font-weight:500;letter-spacing:0.04em;color:#6B7280;padding:10px 16px 4px;text-transform:uppercase;background:#F8FBF9}
+.ing-row{display:grid;grid-template-columns:1fr auto;align-items:center;padding:7px 16px;border-bottom:0.5px solid #E5E7EB}
+.ing-row:last-child{border-bottom:none}
+.ing-name{font-size:13px;color:#1C1C1C;font-weight:500}
+.ing-sub{font-size:11px;color:#6B7280;margin-top:1px}
+.ing-pct{font-size:12px;font-weight:500;color:#6B7280;white-space:nowrap;margin-left:8px}
+.hero-row .ing-name,.hero-row .ing-pct{color:#0F6E56}
+.new-row .ing-name,.new-row .ing-pct{color:#3C3489}
+.gel-row .ing-name,.gel-row .ing-pct{color:#185FA5}
+.gel-section{margin-top:1.5rem}
+.gel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0.75rem;margin-bottom:1rem}
+.gel-card{background:#fff;border:0.5px solid #E5E7EB;border-radius:12px;overflow:hidden}
+.gel-card-head{padding:10px 12px 8px;border-bottom:0.5px solid #E5E7EB;background:#E6F1FB}
+.gel-card-head .fn{font-size:10px;font-weight:500;color:#185FA5;letter-spacing:0.04em;text-transform:uppercase}
+.gel-card-head .nm{font-size:12px;font-weight:500;color:#0C447C;margin-top:2px;line-height:1.4}
+.gel-card-body{padding:10px 12px}
+.gel-card-body .pct{font-size:16px;font-weight:500;color:#1C1C1C;margin-bottom:4px}
+.gel-card-body .desc{font-size:11px;color:#6B7280;line-height:1.5}
+.gel-note-card{background:#fff;border:0.5px solid #E5E7EB;border-radius:12px;padding:1rem 1.25rem;margin-bottom:0.75rem}
+.gel-note-card h5{font-size:13px;font-weight:500;color:#1C1C1C;margin-bottom:6px}
+.gel-note-card p{font-size:12px;color:#6B7280;line-height:1.6}
+.step{display:flex;gap:10px;font-size:12px;color:#6B7280;margin-bottom:6px;align-items:flex-start}
+.step-num{background:#E6F1FB;color:#185FA5;font-weight:500;font-size:11px;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+table{width:100%;border-collapse:collapse}
+th{font-size:11px;font-weight:500;color:#6B7280;text-align:left;padding:8px 16px;border-bottom:0.5px solid #E5E7EB;background:#F8FBF9}
+th:last-child,th:nth-last-child(2){text-align:right}
+td{font-size:13px;padding:8px 16px;border-bottom:0.5px solid #E5E7EB;vertical-align:top}
+tr:last-child td{border-bottom:none}
+.td-name{font-weight:500;color:#1C1C1C}
+.td-sub{font-size:11px;color:#6B7280;margin-top:2px}
+.td-en{font-size:11px;color:#374151;margin-top:2px}
+.td-kr{font-size:11px;color:#6B7280;margin-top:1px}
+.td-pct{text-align:right;font-weight:500;white-space:nowrap;color:#6B7280}
+.td-role{font-size:12px;color:#6B7280}
+.row-hero td .td-name,.row-hero .td-pct{color:#0F6E56}
+.row-gel td .td-name,.row-gel .td-pct{color:#185FA5}
+.row-active td .td-name,.row-active .td-pct{color:#3C3489}
+.section-row td{background:#F8FBF9;font-size:11px;font-weight:500;color:#6B7280;letter-spacing:0.04em;text-transform:uppercase;padding:6px 16px}
+.total-row td{font-weight:500;font-size:13px;border-top:1px solid #D1D5DB}
+.tag{display:inline-block;font-size:10px;padding:1px 6px;border-radius:6px;margin-left:6px;vertical-align:middle}
+.tag-del{background:#FCEBEB;color:#A32D2D}
+.tag-sub{background:#FAEEDA;color:#633806}
+.tag-optional{background:#E5E7EB;color:#4B5563}
+.warn-cell{font-size:11px;color:#92400E;background:#FFFBEB;padding:6px 16px 8px;border-bottom:0.5px solid #E5E7EB;line-height:1.6}
+.note-box{background:#F8FBF9;border:0.5px solid #E5E7EB;border-radius:12px;padding:1rem 1.25rem;margin-top:1rem}
+.note-box h4{font-size:13px;font-weight:500;color:#1C1C1C;margin-bottom:8px}
+.note-item{display:flex;gap:8px;font-size:12px;color:#6B7280;margin-bottom:5px;align-items:flex-start;line-height:1.5}
+.diff-box{background:#F8FBF9;border:0.5px solid #E5E7EB;border-radius:12px;padding:1rem 1.25rem;margin-bottom:1rem}
+.diff-box h4{font-size:13px;font-weight:500;color:#1C1C1C;margin-bottom:8px}
+.diff-item{display:flex;gap:8px;font-size:12px;color:#6B7280;margin-bottom:5px;align-items:flex-start;line-height:1.5}
+.c-plus{color:#0F6E56}.c-minus{color:#A32D2D}.c-replace{color:#185FA5}
+.divider{border:none;border-top:2px solid #E5E7EB;margin:2.5rem 0}
+.section-title{font-size:16px;font-weight:500;color:#1B4332;margin-bottom:4px}
+.section-desc{font-size:13px;color:#6B7280;margin-bottom:1rem}
+@media print{
+  @page{size:A4;margin:15mm 12mm}
+  body{background:#fff;padding:0;max-width:100%;font-size:11px}
+  h1{font-size:16px}
+  .subtitle{font-size:10px;margin-bottom:1rem}
+  .cols{grid-template-columns:1fr 1fr;gap:0.5rem}
+  .panel{border:1px solid #ccc;border-radius:0;break-inside:avoid;margin-bottom:0.5rem}
+  .panel-head{padding:8px 12px}
+  .badge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .section-label{background:#f0f0f0 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:6px 12px 3px}
+  .ing-row{padding:5px 12px}
+  .ing-name{font-size:11px}
+  .ing-sub{font-size:10px}
+  .ing-pct{font-size:10px}
+  .section-row td{background:#f0f0f0 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:4px 12px}
+  .warn-cell{background:#fffbeb !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;border-left:3px solid #d97706;padding:5px 12px}
+  th{background:#f0f0f0 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:5px 12px;font-size:10px}
+  td{padding:5px 12px;font-size:11px}
+  .td-sub{font-size:9px}
+  .gel-grid{grid-template-columns:repeat(4,1fr);gap:0.4rem;break-inside:avoid}
+  .gel-card{border:1px solid #ccc;border-radius:0;break-inside:avoid}
+  .gel-card-head{background:#e6f1fb !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;padding:6px 8px}
+  .gel-card-body{padding:6px 8px}
+  .gel-card-body .pct{font-size:13px}
+  .gel-card-body .desc{font-size:9px}
+  .gel-note-card{border:1px solid #ccc;border-radius:0;break-inside:avoid;padding:0.6rem 0.8rem;margin-bottom:0.4rem}
+  .step{font-size:10px;margin-bottom:4px}
+  .step-num{background:#e6f1fb !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;width:16px;height:16px;font-size:9px}
+  .note-box,.diff-box{border:1px solid #ccc;border-radius:0;padding:0.6rem 0.8rem;break-inside:avoid}
+  .note-item,.diff-item{font-size:10px;margin-bottom:3px}
+  .divider{margin:1rem 0;border-top:1px solid #ccc}
+  .section-title{font-size:13px}
+  .section-desc{font-size:10px}
+  .total-row td{font-size:11px}
+  .tag{font-size:9px;padding:1px 4px}
+  tr{break-inside:avoid}
+  table{break-inside:auto}
+  thead{display:table-header-group}
+}
+</style>
+</head>
+<body>
+
+<h1>蓝甘菊水感果冻面膜（Blue Chamomile Aqua-Jelly Masque）</h1>
+<div class="subtitle">打样方案 v1 — 2026-09 · 基准款：Aesop Blue Chamomile Facial Hydrating Masque（SK59）全成分逆向拆解后的试制处方</div>
+
+<div class="cols">
+  <div class="panel">
+    <div class="panel-head">
+      <span class="badge badge-ref">基准款分析</span>
+      <h3>Aesop 蓝甘菊保湿面膜</h3>
+      <p>依全成分排序逆向判断 · 水感果冻（jelly）型保湿面膜</p>
+    </div>
+    <div class="section-label">剂型结构判断</div>
+    <div class="ing-row"><div><div class="ing-name">骨架</div><div class="ing-sub">丙烯酰基二甲基牛磺酸铵/VP共聚物 — 耐电解质透明凝胶剂（可视为Carbomer的替代型）</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">凝胶触发</div><div class="ing-sub">卡拉胶 + 海盐 — 用电解质激活海藻胶质，形成弹嫩果冻质地</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">增溶</div><div class="ing-sub">聚山梨醇酯-20 把母菊花油、迷迭香油、薰衣草油及轻质酯类分散进透明凝胶中</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">防腐</div><div class="ing-sub">苯氧乙醇+苯甲醇+苯甲酸三重防腐体系，柠檬酸/柠檬酸钠缓冲pH</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">颜色/概念</div><div class="ing-sub">母菊（蓝甘菊）花油中的天蓝烃（Chamazulene）带来的淡青绿色 — 品牌标志性视觉</div></div></div>
+  </div>
+
+  <div class="panel">
+    <div class="panel-head">
+      <span class="badge badge-v1">打样方案 v1</span>
+      <h3>蓝甘菊水感果冻面膜</h3>
+      <p>沿用同一质地技术路线 + 提出防腐体系替代方案</p>
+    </div>
+    <div class="section-label">保留 / 调整点</div>
+    <div class="ing-row"><div><div class="ing-name">骨架 · 凝胶触发</div><div class="ing-sub">保留 Aristoflex类骨架 + 卡拉胶/海盐组合 — 还原基准款质地</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">保湿体系</div><div class="ing-sub">保留甘油/甘油聚醚-26/糖异构物/泛醇的多分子量保湿组合</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">舒缓复合物</div><div class="ing-sub">保留红没药醇+母菊花油+姜根提取物的同一概念</div></div></div>
+    <div class="ing-row"><div><div class="ing-name">防腐体系</div><div class="ing-sub">默认方案：戊二醇/羟基苯乙酮/辛甘醇/山梨酸钾 <span class="tag tag-sub">替代</span></div></div></div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section-title">功能体系详解 · Functional System</div>
+<div class="section-desc">按4个角色分层构建，还原基准款"透明弹嫩果冻"的肤感。</div>
+
+<div class="gel-grid">
+  <div class="gel-card">
+    <div class="gel-card-head"><div class="fn">骨架 · BACKBONE</div><div class="nm">丙烯酰基二甲基牛磺酸铵/VP共聚物</div></div>
+    <div class="gel-card-body"><div class="pct">1.0%</div><div class="desc">耐电解质（盐）的透明凝胶剂，与Carbomer不同，加入海盐后凝胶不会被破坏，可与下方的卡拉胶触发体系共存。</div></div>
+  </div>
+  <div class="gel-card">
+    <div class="gel-card-head"><div class="fn">凝胶触发 · GEL TRIGGER</div><div class="nm">卡拉胶 + 海盐</div></div>
+    <div class="gel-card-body"><div class="pct">0.3% / 0.1%</div><div class="desc">海藻来源的胶质与电解质反应形成弹嫩回弹感，这是Aesop这类产品的标志性质地原理。</div></div>
+  </div>
+  <div class="gel-card">
+    <div class="gel-card-head"><div class="fn">保湿 · 多分子量</div><div class="nm">甘油 / 甘油聚醚-26 / 糖异构物 / 泛醇</div></div>
+    <div class="gel-card-body"><div class="pct">合计 9.5%</div><div class="desc">从低分子（即时肤感）到高分子（持久保湿）阶梯式排布，兼顾使用感与保湿续时。</div></div>
+  </div>
+  <div class="gel-card">
+    <div class="gel-card-head"><div class="fn">舒缓复合物 · CALMING</div><div class="nm">红没药醇 / 母菊花油 / 姜根提取物</div></div>
+    <div class="gel-card-body"><div class="pct">合计 0.48%</div><div class="desc">蓝甘菊（天蓝烃）来源的抗炎舒缓成分，配合姜根提取物补充抗氧化，同时实现淡青绿色视觉与舒缓概念的统一。</div></div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<div class="section-title">打样方案 v1 处方表 · Formula Table</div>
+<div class="section-desc">批量：100 g · 目标外观：半透明淡青绿色果冻，弹嫩回弹，涂抹后水感融化 · 目标pH：5.5–6.0</div>
+
+<table>
+<thead>
+<tr><th>成分名称（中文 / English / 한국어）</th><th>作用</th><th>%（w/w）</th><th>g / 100g</th></tr>
+</thead>
+<tbody>
+
+<tr class="section-row"><td colspan="4">A1相 · 卡拉胶预水化（75–80℃）</td></tr>
+<tr class="row-gel">
+  <td><div class="td-name">卡拉胶（钠盐）</div><div class="td-en">Sodium Carrageenan</div><div class="td-kr">소듐카라기난</div><div class="td-sub">从总用水量中取出15g，加热至75–80℃后缓慢撒入，搅拌至完全透明溶解，冷却至40℃以下再与A2相合并</div></td>
+  <td class="td-role">凝胶触发剂</td>
+  <td class="td-pct">0.3%</td>
+  <td class="td-pct">0.3 g</td>
+</tr>
+
+<tr class="section-row"><td colspan="4">A2相 · 水相基底（室温）</td></tr>
+<tr>
+  <td><div class="td-name">水</div><div class="td-en">Water</div><div class="td-kr">정제수</div><div class="td-sub">扣除A1相所用的15g，剩余全部</div></td>
+  <td class="td-role">溶剂</td>
+  <td class="td-pct">59.86%</td>
+  <td class="td-pct">59.86 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">金缕梅水（弗吉尼亚金缕梅）</div><div class="td-en">Hamamelis Virginiana (Witch Hazel) Water</div><div class="td-kr">버지니아풍년화수</div><div class="td-sub">植物性水基原料，带轻微收敛/舒缓效果</div></td>
+  <td class="td-role">植物水基</td>
+  <td class="td-pct">8.0%</td>
+  <td class="td-pct">8.0 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">甘油</div><div class="td-en">Glycerin</div><div class="td-kr">글리세린</div></td>
+  <td class="td-role">保湿（低分子）</td>
+  <td class="td-pct">5.0%</td>
+  <td class="td-pct">5.0 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">甘油聚醚-26</div><div class="td-en">Glycereth-26</div><div class="td-kr">글리세레스-26</div></td>
+  <td class="td-role">保湿，不粘腻</td>
+  <td class="td-pct">2.5%</td>
+  <td class="td-pct">2.5 g</td>
+</tr>
+<tr class="row-active">
+  <td><div class="td-name">烟酰胺</div><div class="td-en">Niacinamide</div><div class="td-kr">나이아신아마이드</div><div class="td-sub">高温暴露可能黄变 — 必须在室温阶段加入，之后不可再加热超过40℃</div></td>
+  <td class="td-role">活性成分（屏障/亮肤）</td>
+  <td class="td-pct">3.0%</td>
+  <td class="td-pct">3.0 g</td>
+</tr>
+
+<tr class="section-row"><td colspan="4">B相 · 凝胶骨架形成（≤40℃）</td></tr>
+<tr class="row-gel">
+  <td><div class="td-name">丙烯酰基二甲基牛磺酸铵/VP共聚物</div><div class="td-en">Ammonium Acryloyldimethyltaurate/VP Copolymer</div><div class="td-kr">암모늄아크릴로일다이메틸타우레이트/브이피코폴리머</div><div class="td-sub">40℃以下缓慢加入，无需中和，搅拌至粘度上升</div></td>
+  <td class="td-role">凝胶骨架</td>
+  <td class="td-pct">1.0%</td>
+  <td class="td-pct">1.0 g</td>
+</tr>
+
+<tr class="section-row"><td colspan="4">C相 · 增溶部分（室温预混后 ≤40℃加入）</td></tr>
+<tr>
+  <td><div class="td-name">聚山梨醇酯-20</div><div class="td-en">Polysorbate-20</div><div class="td-kr">폴리솔베이트20</div><div class="td-sub">用于将下方油类透明增溶</div></td>
+  <td class="td-role">增溶剂</td>
+  <td class="td-pct">0.4%</td>
+  <td class="td-pct">0.4 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">四异硬脂酸季戊四醇酯</div><div class="td-en">Pentaerythrityl Tetraisostearate</div><div class="td-kr">펜타에리스리틸테트라아이소스테아레이트</div></td>
+  <td class="td-role">轻质柔润剂</td>
+  <td class="td-pct">0.3%</td>
+  <td class="td-pct">0.3 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">椰油辛酸/癸酸三酸甘油酯</div><div class="td-en">Coco-Caprylate/Caprate</div><div class="td-kr">코코-카프릴레이트/카프레이트</div></td>
+  <td class="td-role">轻质柔润剂</td>
+  <td class="td-pct">0.3%</td>
+  <td class="td-pct">0.3 g</td>
+</tr>
+<tr class="row-hero">
+  <td><div class="td-name">母菊（洋甘菊）花油</div><div class="td-en">Chamomilla Recutita (Matricaria) Flower Oil</div><div class="td-kr">마트리카리아꽃오일</div><div class="td-sub">含天蓝烃（Chamazulene）— 淡青绿色的来源，也是定义产品概念的核心成分</div></td>
+  <td class="td-role">核心成分 · 颜色/舒缓</td>
+  <td class="td-pct">0.08%</td>
+  <td class="td-pct">0.08 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">迷迭香叶油</div><div class="td-en">Rosmarinus Officinalis (Rosemary) Leaf Oil</div><div class="td-kr">로즈마리잎오일</div><div class="td-sub">带入芳樟醇/柠檬烯，属需申报过敏原（欧盟/韩国）</div></td>
+  <td class="td-role">天然香气/抗氧化</td>
+  <td class="td-pct">0.03%</td>
+  <td class="td-pct">0.03 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">薰衣草油</div><div class="td-en">Lavandula Angustifolia (Lavender) Oil</div><div class="td-kr">라벤더오일</div><div class="td-sub">带入芳樟醇/柠檬烯，属需申报过敏原（欧盟/韩国）</div></td>
+  <td class="td-role">天然香气/舒缓</td>
+  <td class="td-pct">0.03%</td>
+  <td class="td-pct">0.03 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">生育酚（维生素E）</div><div class="td-en">Tocopherol</div><div class="td-kr">토코페롤</div></td>
+  <td class="td-role">抗氧化</td>
+  <td class="td-pct">0.1%</td>
+  <td class="td-pct">0.1 g</td>
+</tr>
+
+<tr class="section-row"><td colspan="4">D相 · 降温后加入（&lt;35℃）</td></tr>
+<tr class="row-active">
+  <td><div class="td-name">红没药醇</div><div class="td-en">Bisabolol</div><div class="td-kr">비사보롤</div></td>
+  <td class="td-role">舒缓</td>
+  <td class="td-pct">0.2%</td>
+  <td class="td-pct">0.2 g</td>
+</tr>
+<tr class="row-active">
+  <td><div class="td-name">糖异构物</div><div class="td-en">Saccharide Isomerate</div><div class="td-kr">사카라이드아이소머레이트</div><div class="td-sub">需核实供应商规格（纯度/是否已稀释）</div></td>
+  <td class="td-role">保湿（高分子，类NMF）</td>
+  <td class="td-pct">1.0%</td>
+  <td class="td-pct">1.0 g</td>
+</tr>
+<tr class="row-active">
+  <td><div class="td-name">泛醇（维生素B5）</div><div class="td-en">Panthenol</div><div class="td-kr">판테놀</div></td>
+  <td class="td-role">保湿/舒缓</td>
+  <td class="td-pct">1.0%</td>
+  <td class="td-pct">1.0 g</td>
+</tr>
+<tr class="row-active">
+  <td><div class="td-name">姜根提取物</div><div class="td-en">Zingiber Officinale (Ginger) Root Extract</div><div class="td-kr">생강추출물</div></td>
+  <td class="td-role">抗氧化/舒缓辅助</td>
+  <td class="td-pct">0.2%</td>
+  <td class="td-pct">0.2 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">戊二醇 <span class="tag tag-sub">替代</span></div><div class="td-en">Pentylene Glycol</div><div class="td-kr">펜틸렌글라이콜</div><div class="td-sub">替代基准款的苯氧乙醇/苯甲醇/苯甲酸 — 实验室常用广谱防腐体系</div></td>
+  <td class="td-role">防腐/保湿辅助</td>
+  <td class="td-pct">1.0%</td>
+  <td class="td-pct">1.0 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">羟基苯乙酮</div><div class="td-en">Hydroxyacetophenone</div><div class="td-kr">하이드록시아세토페논</div></td>
+  <td class="td-role">防腐</td>
+  <td class="td-pct">0.1%</td>
+  <td class="td-pct">0.1 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">辛甘醇</div><div class="td-en">Ethylhexylglycerin</div><div class="td-kr">에틸헥실글리세린</div></td>
+  <td class="td-role">防腐辅助/除臭</td>
+  <td class="td-pct">0.2%</td>
+  <td class="td-pct">0.2 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">山梨酸钾</div><div class="td-en">Potassium Sorbate</div><div class="td-kr">포타슘소르베이트</div><div class="td-sub">需在pH 6.0以下才能确保防腐效力</div></td>
+  <td class="td-role">防腐</td>
+  <td class="td-pct">0.1%</td>
+  <td class="td-pct">0.1 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">柠檬酸钠</div><div class="td-en">Sodium Citrate</div><div class="td-kr">소듐시트레이트</div></td>
+  <td class="td-role">pH缓冲</td>
+  <td class="td-pct">0.1%</td>
+  <td class="td-pct">0.1 g</td>
+</tr>
+<tr>
+  <td><div class="td-name">柠檬酸</div><div class="td-en">Citric Acid</div><div class="td-kr">시트릭애씨드</div><div class="td-sub">逐滴加入，每次等待2–3分钟后再测量，直至pH达到5.5–6.0</div></td>
+  <td class="td-role">pH调节</td>
+  <td class="td-pct">适量（约0.1%）</td>
+  <td class="td-pct">约0.1 g</td>
+</tr>
+<tr class="row-gel">
+  <td><div class="td-name">海盐</div><div class="td-en">Sea Salt (Maris Sal)</div><div class="td-kr">씨솔트</div><div class="td-sub">凝胶触发剂 — 见下方警示</div></td>
+  <td class="td-role">电解质凝胶触发</td>
+  <td class="td-pct">0.1%</td>
+  <td class="td-pct">0.1 g</td>
+</tr>
+
+<tr><td colspan="4" class="warn-cell">⚠ <strong>电解质（海盐）加入注意事项：</strong> 海盐会与卡拉胶迅速反应，使粘度急剧上升。请勿一次性全量加入，应以0.02–0.03g为单位分次加入并持续搅拌观察粘度，若出现结块（clumping）立即降低搅拌速度。</td></tr>
+<tr><td colspan="4" class="warn-cell">⚠ <strong>烟酰胺加入顺序：</strong> 只能在A2相（室温）加入，绝对不要与A1相的卡拉胶预水化（75–80℃）步骤合并。反复加热或高温暴露会导致黄变。</td></tr>
+
+<tr class="total-row">
+  <td colspan="2"><strong>合计</strong></td>
+  <td class="td-pct"><strong>100%</strong></td>
+  <td class="td-pct"><strong>100 g</strong></td>
+</tr>
+
+</tbody>
+</table>
+
+<div class="diff-box">
+  <h4>与基准款的主要差异 · Key differences vs Aesop 蓝甘菊保湿面膜</h4>
+  <div class="diff-item"><span class="c-replace">⇄</span><span><strong>防腐体系替换：</strong>苯氧乙醇/苯甲醇/苯甲酸 → 戊二醇/羟基苯乙酮/辛甘醇/山梨酸钾（实验室方法论文件中标注的默认优先体系）</span></div>
+  <div class="diff-item"><span class="c-plus">＋</span><span><strong>新增工艺提示：</strong>明确标注卡拉胶预水化（75–80℃）与海盐分次加入的风险点 — 这是基准款全成分表本身不会体现的实操风险区间</span></div>
+  <div class="diff-item"><span class="c-minus">－</span><span><strong>简化说明：</strong>由于品牌未公开具体百分比，本表中的用量是基于全成分排序及各原料常规用量区间推算得出的估计值，需通过实际中试小样重新校准</span></div>
+</div>
+
+<div class="note-box">
+  <h4>制备工艺备注</h4>
+  <div class="note-item"><span class="c-plus">●</span><span><strong>工艺顺序：</strong>A1（卡拉胶预水化，75–80℃→冷却）→ 与A2（水相，室温）合并 → B（Aristoflex类骨架，≤40℃）→ C（增溶油相预混后≤40℃加入，确认透明度）→ D（降温后加入活性成分/防腐/pH调节/海盐，&lt;35℃）</span></div>
+  <div class="note-item"><span class="c-plus">●</span><span><strong>外观目标：</strong>半透明淡青绿色，摇动后能弹嫩回弹，涂抹在皮肤上呈水感融化质地</span></div>
+  <div class="note-item"><span class="c-plus">●</span><span><strong>目标pH：</strong>5.5–6.0（同时兼顾烟酰胺稳定区间与山梨酸钾防腐效力区间）</span></div>
+  <div class="note-item"><span class="c-plus">●</span><span><strong>1:1还原防腐方案：</strong>如需完全对齐基准款，可将防腐体系换回苯氧乙醇0.6% + 苯甲醇0.3% + 苯甲酸0.1%（但会与"洁净美妆"定位产生冲突）</span></div>
+  <div class="note-item"><span class="c-plus">●</span><span><strong>v2方向构想：</strong>可尝试将实验室的PDRN纳米化工艺应用于此处方，小比例（0.05–0.1%）替代糖异构物做对比试样，把"渗透/修复"叙事与蓝甘菊舒缓概念结合，作为差异化选项供后续评估</span></div>
+</div>
+
+<div class="gel-note-card">
+  <h5>⚠ 需核对原料库存（下次沟通前）</h5>
+  <p>卡拉胶（钠盐）与丙烯酰基二甲基牛磺酸铵/VP共聚物（Aristoflex AVC类）目前实验室是否有库存尚未核实，因为 lab_context.md 中的 Google Sheets 库存表ID仍是占位符（YOUR_INVENTORY_SHEET_ID）。若提供真实表格ID，可继续进行库存对照。</p>
+</div>
+
+</body>
+</html>
